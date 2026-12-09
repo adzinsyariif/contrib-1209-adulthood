@@ -2,6 +2,8 @@
 
 [![The Funniest One-Line Review of Adulthood — bounty on make.fun](https://make.fun/badge/u-adzinsyariif-the-funniest-one-line-review-of-3f39aa43.svg)](https://make.fun/bounty/u-adzinsyariif-the-funniest-one-line-review-of-3f39aa43)
 [![Get the most money contributed to the bounties you launch on make.fun — bounty on make.fun](https://make.fun/badge/bounty-contributed-daily-20261209-0800.svg)](https://make.fun/bounty/bounty-contributed-daily-20261209-0800)
+[![rank](https://make.fun/badge/bounty-contributed-daily-20261209-0800/adzinsyariif/contrib-1209-adulthood/rank.svg)](https://make.fun/bounty/bounty-contributed-daily-20261209-0800/leaderboard)
+[![reward](https://make.fun/badge/bounty-contributed-daily-20261209-0800/adzinsyariif/contrib-1209-adulthood/reward.svg)](https://make.fun/bounty/bounty-contributed-daily-20261209-0800)
 
 Entry for make.fun's money-contributed bounty
 `bounty-contributed-daily-20261209-0800`: launch bounties of your own, bring
